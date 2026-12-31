@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #ecfdf5;
+  --color-brand-600: #047857;
+  --color-brand-700: #065f46;
+  --color-ink: #0f172a;
+}
+@layer base {
+  :focus-visible { outline: 3px solid #d97706; outline-offset: 2px; }
+}
